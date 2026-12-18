@@ -1139,21 +1139,21 @@
     "sourceUrl": "https://finviz.com/quote.ashx?t=WMT"
   },
   "NFLX": {
-    "dcfValue": 55.14220438162029,
-    "peCrossCheck": 98.7028622899083,
+    "dcfValue": 54.7264598307273,
+    "peCrossCheck": 99.13333106721203,
     "scenario": "Base",
     "currency": "USD",
-    "modelDate": "2026-09-15",
-    "valuationDate": "2026-09-14",
-    "workbook": "outputs/01a0a62b-447e-7231-ad76-34e8211d28cd/NFLX_Valuation.xlsx",
+    "modelDate": "2026-10-21",
+    "valuationDate": "2026-10-21",
+    "workbook": "outputs/01a0a62b-447e-7231-ad76-34e8211d28cd/NFLX_Valuation_2026-10-21.xlsx",
     "dcfCell": "Summary!E9",
     "peCell": "Summary!E10",
     "dcfBasis": "Detailed source-backed DCF model; see workbook source cell",
     "peBasis": "Detailed source-backed forward P/E cross-check; see workbook source cell",
     "method": "Detailed source-backed model",
     "status": "Available",
-    "sourceCheckedOn": "2026-09-18",
-    "sourceUrl": "https://finviz.com/quote.ashx?t=NFLX"
+    "sourceCheckedOn": "2026-10-21",
+    "sourceUrl": "outputs/01a0a62b-447e-7231-ad76-34e8211d28cd/NFLX_Valuation_2026-10-21.xlsx"
   },
   "VST": {
     "dcfValue": 86.15818208414305,
